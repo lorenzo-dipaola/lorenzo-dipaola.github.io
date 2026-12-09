@@ -51,8 +51,6 @@ This genealogy is not linear. Instead, it reveals recurrences and transformation
 
 ## Toward an Integrated Model: Sport as Media Ecology
 
-![](/images/sport5.jpg)
-
 The theoretical framework is rooted in media ecology:  
 sport is understood as a communicative environment shaped by — and shaping — the media that represent it.
 

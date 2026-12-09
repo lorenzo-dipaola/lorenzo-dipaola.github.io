@@ -1,7 +1,7 @@
 ---
 layout: single
-title: "ViVo – Visualizing Voices"
-description: "ViVo (Visualizing Voices) is a research project on Corriere dei Piccoli, oral culture, childhood, and the transformation of Italian comics within media ecology."
+title: "ViVo – Visualising Voices"
+description: "ViVo (Visualising Voices) is a research project on Corriere dei Piccoli, oral culture, childhood, and the transformation of Italian comics within media ecology."
 permalink: /projects/vivo/
 author_profile: true
 ---
@@ -78,7 +78,28 @@ Case studies such as the transformation of *Buster Brown* into *Mimmo* and the I
 
 ---
 
-## Key publication
+## Phase 4 – The issue as an editorial machine
+
+The fourth phase changes the unit of analysis: from the comics page to the **issue as a whole**. The child who opened *Corriere dei Piccoli* on a Sunday did not meet a comic strip in isolation, but a designed environment of twenty sides, in which comics, serialised novels, educational columns, readers’ correspondence and advertising were set together in a predictable order, week after week.
+
+The phase rests on a page-by-page census of all 105 issues published between December 1908 and December 1910: **4,161 items**, each recorded by page, genre and, for the comics plates, author. The census shows that comics were only a fraction of what the magazine printed: four plates per issue, against a growing advertising wrapper addressed to parents.
+
+Drawing on the sociological concept of **commensuration** (Espeland and Stevens), the research reads the magazine as an editorial device of selection. American Sunday pages, French serial novels, Italian covers and advertisements are reduced to the same modular unit, the printed page, and whatever does not fit is cut. Read this way, the removal of speech balloons is not a sign of Italian backwardness but one effect of a wider typographic discipline, through which a modern industrial medium shaped the visual, verbal and commercial imagination of a bourgeois, urban child readership.
+
+A complementary line of this phase looks at the Italian-produced pages of **Attilio Mussino** and **Antonio Rubino**. Here the panel grid and the rhymed captions appear as a performative space where folkloric and oral forms (cantastorie, nursery rhymes, fairy tales, Commedia dell’arte) meet the forms of emerging mass culture (café chantant, the illustrated press, new regimes of visual modernity). This reading also questions the criteria by which comics historiography has built its canon, treating *Corriere dei Piccoli* as a belated variant of the American model.
+
+This phase was presented at the conferences *Periodicals and Their Practices of Selection* (Marburg, October 2026, with Eva Van de Wiele) and *Drawing Connections – The Stories We Tell* (Malmö, November 2026).
+
+---
+
+## Key publications
+
+- **Playing with the Other: Race, Spectacle, and Visual Pedagogy in *Corriere dei Piccoli*, 1908–1910**  
+  *Image & Narrative*, accepted for publication  
+  Data: [Corriere dei Piccoli 1908–1910 — Racialised Representations Dataset](https://doi.org/10.5281/zenodo.20053781) (Zenodo, CC BY 4.0)
+
+- **Italian Fascism, the Middle-Class Imaginary, and Urbanization: Carlo Bisi’s *Sor Pampurio* in the Pages of *Corriere dei Piccoli***  
+  (with G. Busi Rizzi), *Journal of Graphic Novels and Comics*, accepted for publication
 
 - **La bande chantée: tradition orale et croyances pédagogiques dans le *Corriere dei Piccoli***  
   (with Eva Van de Wiele), *Comicalités. Études de culture graphique*, 2024  
@@ -87,6 +108,14 @@ Case studies such as the transformation of *Buster Brown* into *Mimmo* and the I
 ---
 
 ## Conference presentations
+
+- **Beyond the Balloon: The *Corriere dei Piccoli* Page (1908–1910) as a Performative Space between Folklore and Modernity**  
+  *Drawing Connections – The Stories We Tell*, Malmö University, November 2026  
+  [Download slides (PDF)](/files/vivo/vivo-malmo-2026.pdf)
+
+- **Corriere dei Piccoli as an Editorial Device of Selection: Comics, Serialised Novels, Columns, and Bourgeois Pedagogy (1908–1910)**  
+  (with Eva Van de Wiele), *Periodicals and Their Practices of Selection*, Philipps-Universität Marburg, October 2026  
+  [Download slides (PDF)](/files/vivo/vivo-marburg-2026.pdf)
 
 - **Playing with the Other: Race, Spectacle and Visual Pedagogy in *Corriere dei Piccoli* (1908–1909)**  
   *Comics and the Politics of Looking*, Ghent, September 2025  
