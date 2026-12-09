@@ -15,6 +15,14 @@ This page presents a selection of invited talks, conference papers, and academic
   *Periodika und ihre Praktiken des Auswählens / Periodicals and Their Practices of Selection* – Philipps-Universität Marburg (Germany), 9–10 October 2026  
   [Slides (PDF)](/files/vivo/vivo-marburg-2026.pdf)
 
+- **La seduzione della carta. Il fumetto erotico italiano tra divismo e mutamenti di genere** (with Manuela Di Franco)  
+  *Society for Italian Studies Biennial Conference* – Trinity College Dublin and University College Dublin (Ireland), 9–11 July 2026  
+  [Slides (PDF)](/files/dublin-2026-seduzione-della-carta.pdf) – contains sexually explicit images from 1960s–1970s comics, shown as research material
+
+- **Les aventures de l’Intrépide. Cino Del Duca, una rivoluzione editoriale italofrancese**  
+  *Fumetto & Bande Dessinée* – Università Ca’ Foscari Venezia (Italy), 26–27 February 2026  
+  Published in *Pandemos*, 4 (2026): [full text](https://ojs.unica.it/index.php/pandemos/article/view/7189/6850)
+
 ## 2025
 
 - **Playing with the Other: Race, Spectacle and Visual Pedagogy in Early Italian Comics**  
@@ -26,9 +34,9 @@ This page presents a selection of invited talks, conference papers, and academic
 - **Corriere dei Piccoli in the Italian Media Ecosystem: Orality, Childhood, and Cultural Transformations**  
   University of Messina, Noto (Italy)
 
-- **“L’Indicatore della stampa periodica” and the Moral Regulation of Illustrated Press (1954–1963):  
-  A Laboratory of the Catholic Canon in Postwar Italy**  
-  IULM University, Milan (Italy)
+- **“L’Indicatore della stampa periodica” e la regolamentazione morale della stampa illustrata (1954–1963): un laboratorio del canone cattolico nell’Italia del boom** (with Giorgio Busi Rizzi)  
+  *Testo e immagine nei periodici illustrati dell’Italia del boom* – IULM University, Milan (Italy), 4–5 December 2025  
+  [Slides (PDF)](/files/iulm-2025-indicatore-stampa-periodica.pdf)
 
 - **Ageing Badly: Authorial Celebrity and Generational Misalignment in the Italian Comics Field**  
   University of Bologna (Italy)

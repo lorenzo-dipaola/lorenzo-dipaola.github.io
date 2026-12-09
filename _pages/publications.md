@@ -10,8 +10,7 @@ For an up-to-date overview, see also my [ORCID profile](https://orcid.org/0000-0
 
 ## Monograph
 
-★ **Di Paola, L.** (2019). *L’inafferrabile medium. Una cartografia delle teorie del fumetto dagli anni Venti a oggi* [The Elusive Medium: A Cartography of Comics Theories from the 1920s to the Present]. Naples: Alessandro Polidoro Editore, series *L’Eternauta*. Based on the doctoral dissertation defended at the University of Salerno.  
-[Publisher’s page](https://www.alessandropolidoroeditore.it/libreria/fuori-collana/linafferrabile-medium-di-lorenzo-di-paola/)
+★ **Di Paola, L.** (2019). *L’inafferrabile medium. Una cartografia delle teorie del fumetto dagli anni Venti a oggi* [The Elusive Medium: A Cartography of Comics Theories from the 1920s to the Present]. Naples: Alessandro Polidoro Editore, series *L’Eternauta*. Based on the doctoral dissertation defended at the University of Salerno.
 
 ---
 
@@ -25,7 +24,10 @@ Busi Rizzi, G., & **Di Paola, L.** (accepted). Italian Fascism, the Middle-Class
 Data: [doi.org/10.5281/zenodo.20053781](https://doi.org/10.5281/zenodo.20053781)
 
 **Di Paola, L.** (2026). Les aventures de l’Intrépide: Cino Del Duca, una rivoluzione editoriale italofrancese. *Pandemos*, 4, 1–11.  
-[doi.org/10.13125/pan-7189](https://doi.org/10.13125/pan-7189)
+[Full text](https://ojs.unica.it/index.php/pandemos/article/view/7189/6850)
+
+**Di Paola, L.** (2026). Calcio e fumetto: la *disegnata* dalla carta al digitale. *Eracle. Journal of Sport and Social Sciences*, 9(1).  
+[Full text (PDF)](/files/Di_Paola_2026_Eracle_calcio-e-fumetto.pdf)
 
 Busi Rizzi, G., & **Di Paola, L.** (2026). *L’Indicatore della stampa periodica* e la regolamentazione morale della stampa illustrata: un laboratorio del canone cattolico nell’Italia del boom. *Polifemo. Rivista semestrale di comparatistica letteraria*, 31, 3–26.
 
@@ -36,17 +38,19 @@ Busi Rizzi, G., & **Di Paola, L.** (2026). *L’Indicatore della stampa periodic
 [Full text](https://rosa.uniroma1.it/rosa03/mediascapes/article/view/19101)
 
 ★ Busi Rizzi, G., & **Di Paola, L.** (2025). Ghosts of Our Lives: A Hauntological Reading of Multiverse Fiction in Contemporary Verbo-Visual Media. *Cinergie – Il cinema e le altre arti*, 27, 113–127.  
-[doi.org/10.6092/issn.2280-9481/21677](https://doi.org/10.6092/issn.2280-9481/21677)
+[Full text](https://cinergie.unibo.it/article/view/21677)
 
 Busi Rizzi, G., & **Di Paola, L.** (2025). Calypsis. Submerged Worlds and the Post-Apocalyptic Imaginary in Contemporary Italian Comics. *Between*, 15(30).  
 [doi.org/10.13125/2039-6597/6643](https://doi.org/10.13125/2039-6597/6643)
 
-**Di Paola, L.** (2025). Radici underground: un’analisi mediologica del fumetto italiano underground. *Simultanea*, 4(1).
+**Di Paola, L.** (2025). Radici underground: un’analisi mediologica del fumetto italiano underground. *Simultanea*, 4(1).  
+[Full text](https://italianpopculture.org/radici-underground-unanalisi-mediologica-del-fumetto-italiano-underground/)
 
 **Di Paola, L.**, Tirino, M., & Castellano, S. (2024). Villain, eroi, vittime sacrificali. L’evoluzione delle rappresentazioni della disabilità nei fumetti Bonelli (1990–2020). *Cuadernos de Filología Italiana*, 31, 101–111.  
 [doi.org/10.5209/cfit.92788](https://doi.org/10.5209/cfit.92788)
 
-Busi Rizzi, G., **Di Paola, L.**, & Dal Canto, R. (2024). Mon semblable, mon frère: Adaptation Strategies, Imaginary, and Aesthetics in Marco and Antonio Manetti’s *Diabolik* Trilogy. *Cinergie – Il cinema e le altre arti*, 25, 117–129.
+Busi Rizzi, G., **Di Paola, L.**, & Dal Canto, R. (2024). Mon semblable, mon frère: Identity Needs, Imaginary, and Aesthetics in Marco and Antonio Manetti’s *Diabolik* Trilogy. *Cinergie – Il cinema e le altre arti*, 25, 117–129.  
+[Full text](https://cinergie.unibo.it/article/view/18922)
 
 ★ **Di Paola, L.**, & Van de Wiele, E. (2024). La bande chantée : tradition orale et croyances pédagogiques dans le *Corriere dei Piccoli*. *Comicalités. Études de culture graphique* (La bande dessinée à voix haute).  
 [doi.org/10.4000/12w71](https://doi.org/10.4000/12w71)
@@ -63,17 +67,17 @@ Busi Rizzi, G., **Di Paola, L.**, & Dal Canto, R. (2024). Mon semblable, mon fr�
 ★ Busi Rizzi, G., & **Di Paola, L.** (2023). Remediation processes and reading protocols: A genealogy of digital comics. *Studies in Comics*, 14(1), 29–42.  
 [doi.org/10.1386/stic_00093_1](https://doi.org/10.1386/stic_00093_1)
 
-Centorrino, M., & **Di Paola, L.** (2023). Dalla Chickie-Run alla challenge di Casal Palocco: piattaforme, content creator e immaginari. *Im@go. A Journal of the Social Imaginary*, 22, 15–39.  
-[Full text](https://cab.unime.it/journals/index.php/IMAGO/article/view/4071)
+Centorrino, M., & **Di Paola, L.** (2023). Dalla Chickie-Run alla challenge di Casal Palocco: piattaforme, content creator e immaginari. *Im@go. A Journal of the Social Imaginary*, 22, 297–313.  
+[Full text](https://riviste.unime.it/index.php/IMAGO/it/article/view/4071)
 
-Busi Rizzi, G., & **Di Paola, L.** (2023). Tous les garçons et les filles de mon âge? Comics as a nexus to Italian youth media cultures and generational imaginaries. *Elephant & Castle*, 30, 148–159.  
-[Full text](https://elephantandcastle.unibg.it/index.php/eac/article/view/456)
+Busi Rizzi, G., & **Di Paola, L.** (2023). Tous les garçons et les filles de mon âge? Comics as a nexus to Italian youth media cultures and generational imaginaries. *Elephant & Castle*, 30, 148–160.  
+[Journal page](https://elephantandcastle.unibg.it/index.php/eac/article/view/456)
 
 Centorrino, M., **Di Paola, L.**, Condemi, J., & Ferrigno, C. (2023). Conoscere il metaverso: device, corpi, luoghi e relazioni. *Complessità*, 2023(1), 34–72.  
 [Repository record](https://iris.unime.it/handle/11570/3250913)
 
 Centorrino, M., & **Di Paola, L.** (2022). L’opera d’arte nell’era della sua colonizzazione. I rischi del Metaverso. *Im@go. A Journal of the Social Imaginary*, 19, 195–209.  
-[Full text](https://cab.unime.it/journals/index.php/IMAGO/article/view/3583)
+[Full text](https://riviste.unime.it/index.php/IMAGO/it/article/view/3583)
 
 **Di Paola, L.** (2022). In the maze of media education: The TESEO toolkit. *Sociétés*, 156(2), 43–53.  
 [doi.org/10.3917/e.soc.156.0043](https://doi.org/10.3917/e.soc.156.0043)
@@ -81,7 +85,8 @@ Centorrino, M., & **Di Paola, L.** (2022). L’opera d’arte nell’era della s
 Busi Rizzi, G., & **Di Paola, L.** (2022). The dawn of the living communities: for a mediology of horror fandom in *Dylan Dog*. *H-ermes. Journal of Communication*, 21, 149–172.  
 [doi.org/10.1285/i22840753n21p149](https://doi.org/10.1285/i22840753n21p149)
 
-**Di Paola, L.** (2019). Alla ricerca di una nuova identità disciplinare. Il fumetto e la transdisciplinarità. *Mediascapes Journal*, 13, 47–55.
+**Di Paola, L.** (2019). Alla ricerca di una nuova identità disciplinare. Il fumetto e la transdisciplinarità. *Mediascapes Journal*, 13, 47–55.  
+[Full text](https://rosa.uniroma1.it/rosa03/mediascapes/article/view/16353)
 
 **Di Paola, L.** (2019). Strisce digitali. Forme narrative e trasformazioni culturali nel fumetto contemporaneo. *Funes. Journal of Narratives and Social Sciences*, 3, 39–50.
 
