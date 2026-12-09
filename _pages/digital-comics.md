@@ -17,9 +17,19 @@ This research line reconstructs a **genealogy of digital comics**. Rather than t
 
 With Mario Tirino, I traced the origins of digital comics to the 1980s, the decade in which comics first met digital tools. The article in *Studies in Comics* (2023) analyses three works: Michael Saenz’s *Shatter* (First Comics, 1985), *Iron Man: Crash* (Marvel, 1988) and Pepe Moreno’s *Batman: Digital Justice* (DC Comics, 1990). Their creators experimented with still rudimentary computers and software, and at the same time imagined dystopian, cyberpunk futures: a paradoxical co-presence of enthusiasm and anxiety about information technologies.
 
+<figure class="figure--narrow">
+  <img src="/images/digital-batman-digital-justice.jpg" alt="A computer-generated comics page: a crowd, skyscrapers on a psychedelic background, a 3D Joker and Batman">
+  <figcaption>Pepe Moreno, <em>Batman: Digital Justice</em> (DC Comics, 1990).</figcaption>
+</figure>
+
 ## Remediation and reading protocols
 
 “Remediation processes and reading protocols” (*Studies in Comics*, 2023) follows the main evolutionary lines of digital comics through a media-archaeological lens: seriality, the tension between popular form and artwork, the persistence of orality, which returns after the digital turn, and the close ties of comics with cinema and video games. Two case studies anchor the analysis: Lorenzo Ghetti and Carlo Trimarchi’s webcomic *To Be Continued* and Andrew Hussie’s *Homestuck*, with its participatory transmediality. An earlier article, “Strisce digitali” (*Funes*, 2019), had already read *To Be Continued* to show how digital comics reshape ways of viewing and narrative techniques.
+
+<figure class="figure--medium">
+  <img src="/images/digital-to-be-continued.jpg" alt="Logo of the webcomic To Be Continued, with a masked teenage hero on a hoverboard">
+  <figcaption>Lorenzo Ghetti and Carlo Trimarchi, <em>To Be Continued</em> (webcomic, 2014–2017).</figcaption>
+</figure>
 
 Both articles appeared in the special issue *Comics Strike Back! Digital Forms, Digital Practices, Digital Audiences*, which I co-edited with Giorgio Busi Rizzi and Nicoletta Mandolini. The issue covers the history of digital comics, creative questions such as multimedia and the passage from screen to print, and the role of social media and platforms in the making, circulation and reception of comics.
 
@@ -34,6 +44,11 @@ The coda argues that social networks, with their carousels, short formats and da
 ## Zerocalcare: authorship and narrative ecosystem
 
 “Dimentica l’autore” (ETS, 2024) studies Zerocalcare’s work as a **narrative ecosystem** rather than a planned transmedia franchise: a complex, open structure of artefacts across comics, blog, cinema, television and merchandising, held together by the overlap of author, narrator and character. The chapter follows the pseudonym, born online, the blog as a way to build a community of readers before the first book, and the use of the logics of platform society and microcelebrity. It shows a strong authorial control over the ecosystem, from merchandising to the Netflix posters, and an authorship that seems to dissolve into the author’s “tribe” and audience, in an almost complete identification between author and readers.
+
+<figure class="figure--medium">
+  <img src="/images/digital-zerocalcare.jpg" alt="A still from an animated work by Zerocalcare: a frightened character among tall grass">
+  <figcaption>A still from Zerocalcare’s animated work.</figcaption>
+</figure>
 
 ## Transmedia seriality
 

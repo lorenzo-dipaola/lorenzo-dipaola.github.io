@@ -1,6 +1,7 @@
 # Projects and research lines shown as cards on the home and Projects pages.
 # line: colour key (vivo, panics, digital, sport, messina); image: optional, under /images/
 - line: vivo
+  featured: true
   kicker: FNRS project · ULB · 2025–2028
   title: ViVo – Visualising Voices
   url: /projects/vivo/
@@ -29,7 +30,7 @@
   image_alt: A disegnata by Carmelo Silva showing a Milan–Inter derby action
   text: Sport and comics as twin products of modernity, from Carmelo Silva’s disegnata to digital fandom.
 - line: messina
-  kicker: Completed project · University of Messina · 2021–2023
+  kicker: Completed project · 2021–2023
   title: Digital Processes of Refunctionalisation
   url: /projects/rifunzionalizzazione/
   image: vr_child_dna.jpg
