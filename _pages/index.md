@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Lorenzo Di Paola | Comics Studies and Media Ecology"
+title: "Comics Studies and Media Ecology"
 description: "Academic website of Lorenzo Di Paola, FNRS postdoctoral researcher at Université libre de Bruxelles. Research on comics studies, media ecology, visual culture, and cultural sociology."
 permalink: /
 author_profile: true
@@ -43,7 +43,7 @@ In this sense, media panics function as sensitive indicators of the tensions sha
 I am currently an FNRS Postdoctoral Researcher at the Université libre de Bruxelles, where I lead the project  
 **[ViVo – Visualising Voices](/projects/vivo/)**, devoted to the study of the remediation of orality in early illustrated children’s periodicals, with a particular focus on *Corriere dei Piccoli* (1908–1931).
 
-Alongside this project, I am completing the monograph *Panic in Comics* (forthcoming, Leuven University Press), which examines the moral regulation of comics in post-war Italy.
+Alongside this project, I am completing the monograph *Panics in Comics* (manuscript in peer review with Leuven University Press), which examines the moral regulation of comics in post-war Italy.
 
 ---
 

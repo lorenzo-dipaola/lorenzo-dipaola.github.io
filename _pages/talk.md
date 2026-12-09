@@ -55,7 +55,7 @@ This page presents a selection of invited talks, conference papers, and academic
 - **Underground Roots: A Mediological Analysis of Italian Underground Comics**  
   Bibliotheca Hertziana – Max Planck Institute (Rome) – *Invited*
 
-- **From Print to Digital: Histories and Paths of an Inafferrable Medium**  
+- **From Print to Digital: Histories and Paths of an Elusive Medium**  
   University of L’Aquila – Centre for Transcodification Studies – *Invited*
 
 - **New Forms and Reading Protocols: For a Genealogy of Digital Comics**    

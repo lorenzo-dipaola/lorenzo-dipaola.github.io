@@ -7,7 +7,7 @@ My teaching activity focuses on media studies, comics studies, visual culture, a
 
 ## Courses taught
 
-### Theories and Sociologies of Comics
+### Theories and Sociologies of Comics from Print to Digital
 **MA programme – University of Salerno**
 
 Course focusing on the history, theory, and sociology of comics, from early print cultures to digital comics. The course combines media ecology, cultural studies, and visual analysis.
@@ -20,7 +20,7 @@ Course focusing on the history, theory, and sociology of comics, from early prin
 - **For a Fistful of Celebrity: Sport, Media, and Stardom in Italian Culture**  
   Doctoral Seminar – University of Salerno (2024)
 
-- **From Print to Digital: Histories and Paths of an Inafferrable Medium**  
+- **From Print to Digital: Histories and Paths of an Elusive Medium**  
   University of L’Aquila – Centre for Transcodification Studies (2022)
 
 - **The Image from Hypertext to Transmediality**  
@@ -31,6 +31,6 @@ Course focusing on the history, theory, and sociology of comics, from early prin
 
 ## Academic supervision and activities
 
-- Seminar organisation and moderation within the MA programme *Theories and Sociologies of Comics* (University of Salerno)
+- Seminar organisation and moderation within the MA course *Theories and Sociologies of Comics from Print to Digital* (University of Salerno)
 - Teaching activities connected to national and international research projects
 
