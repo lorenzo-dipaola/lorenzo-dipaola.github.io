@@ -8,7 +8,8 @@ This page presents a selection of invited talks, conference papers, and academic
 ## 2026
 
 - **Beyond the Balloon: The *Corriere dei Piccoli* Page (1908–1910) as a Performative Space between Folklore and Modernity**  
-  *Drawing Connections – The Stories We Tell* – Malmö University (Sweden), 13–14 November 2026
+  *Drawing Connections – The Stories We Tell* – Malmö University (Sweden), 13–14 November 2026  
+  [Slides (PDF)](/files/vivo/vivo-malmo-2026.pdf)
 
 - **Corriere dei Piccoli as an Editorial Device of Selection: Comics, Serialised Novels, Columns, and Bourgeois Pedagogy (1908–1910)** (with Eva Van de Wiele)  
   *Periodika und ihre Praktiken des Auswählens / Periodicals and Their Practices of Selection* – Philipps-Universität Marburg (Germany), 9–10 October 2026  

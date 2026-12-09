@@ -24,7 +24,8 @@ Busi Rizzi, G., & **Di Paola, L.** (accepted). Italian Fascism, the Middle-Class
 ★ **Di Paola, L.** (accepted). Playing with the Other: Race, Spectacle, and Visual Pedagogy in *Corriere dei Piccoli*, 1908–1910. *Image & Narrative*.  
 Data: [doi.org/10.5281/zenodo.20053781](https://doi.org/10.5281/zenodo.20053781)
 
-**Di Paola, L.** (accepted). Les aventures de l’Intrépide Cino Del Duca. Una rivoluzione editoriale italofrancese. *Pandemos*.
+**Di Paola, L.** (2026). Les aventures de l’Intrépide: Cino Del Duca, una rivoluzione editoriale italofrancese. *Pandemos*, 4, 1–11.  
+[doi.org/10.13125/pan-7189](https://doi.org/10.13125/pan-7189)
 
 Busi Rizzi, G., & **Di Paola, L.** (2026). *L’Indicatore della stampa periodica* e la regolamentazione morale della stampa illustrata: un laboratorio del canone cattolico nell’Italia del boom. *Polifemo. Rivista semestrale di comparatistica letteraria*, 31, 3–26.
 
