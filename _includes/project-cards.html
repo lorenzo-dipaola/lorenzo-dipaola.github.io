@@ -1,7 +1,13 @@
-<ul class="cards">
+{%- comment -%}
+  Project cards. Params: featured=true shows only the featured project as a
+  wide card; featured=false shows the others; no param shows all.
+{%- endcomment -%}
+<ul class="cards{% if include.featured == true %} cards--featured{% endif %}{% if include.layout == "bento" %} cards--bento{% endif %}">
 {%- for p in site.data.projects -%}
-  <li class="card line--{{ p.line }}">
-    {%- if p.image %}<a href="{{ p.url }}" tabindex="-1" aria-hidden="true"><img class="card__img" src="/images/{{ p.image }}" alt="" loading="lazy"></a>{% endif %}
+  {%- if include.featured == true and p.featured != true %}{% continue %}{% endif -%}
+  {%- if include.featured == false and p.featured == true %}{% continue %}{% endif %}
+  <li class="card line--{{ p.line }}{% if include.featured == true %} card--wide{% endif %}{% if include.layout == "bento" and p.featured == true %} card--lead{% endif %}">
+    {%- if p.image %}<a class="card__media" href="{{ p.url }}" tabindex="-1" aria-hidden="true"><img class="card__img" src="/images/{{ p.image }}" alt="" loading="lazy"></a>{% endif %}
     <div class="card__body">
       <p class="card__kicker">{{ p.kicker }}</p>
       <h3 class="card__title"><a href="{{ p.url }}">{{ p.title }}</a></h3>
