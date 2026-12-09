@@ -1,5 +1,7 @@
 ---
 title: "Le dinamiche digitali della rifunzionalizzazione"
+line: messina
+line_label: "Completed project · University of Messina · 2021–2023"
 permalink: /projects/rifunzionalizzazione/
 author_profile: true
 ---
@@ -14,7 +16,7 @@ The work combined media sociology, cultural studies, and visual culture, analysi
 
 ---
 
-## ◼︎ 1. Digital experiences and the transformation of the body
+## 1. Digital experiences and the transformation of the body
 
 A core part of the project explored how VR and AR devices recalibrate perception and embodiment.  
 Digital environments were treated not simply as “virtual spaces”, but as **situated experiences** in which:
@@ -29,7 +31,7 @@ These reflections emerged from the analysis of VR cycling systems, immersive tra
 
 ---
 
-## ◼︎ 2. Digital spaces as reconfigured environments
+## 2. Digital spaces as reconfigured environments
 
 The project examined how digital platforms generate **new spatial logics** where:
 
@@ -41,7 +43,7 @@ These changes were conceptualised as a shift from “places” to **media-shaped
 
 ---
 
-## ◼︎ 3. The refunctionalization of cultural imaginaries
+## 3. The refunctionalization of cultural imaginaries
 
 Digital platforms do not simply host cultural content: they **reshape it**.  
 The project analysed how imaginaries related to identity, fandom, narrative consumption, and self-presentation are **reframed through platform logics**, including:
@@ -55,7 +57,7 @@ Rather than establishing new imaginaries, platforms tend to **redirect existing 
 
 ---
 
-## ◼︎ 4. Sport, datafication, and the mediated body
+## 4. Sport, datafication, and the mediated body
 
 Drawing on case studies on cycling platforms and digital sports communities, the project explored how digital systems:
 
@@ -68,7 +70,7 @@ These observations reveal a broader tendency: the digitalisation of sport genera
 
 ---
 
-## ◼︎ 5. Everyday life in post-pandemic media ecosystems
+## 5. Everyday life in post-pandemic media ecosystems
 
 The project also examined how the pandemic accelerated the **integration of digital technologies** into daily routines, consolidating:
 
@@ -82,7 +84,7 @@ Digital systems thus operate as *refunctionalizers* of ordinary life: instead of
 
 ---
 
-## ◼︎ Synthesis: Digital technology as continuous transformation
+## Synthesis: Digital technology as continuous transformation
 
 Across all areas of investigation, the project showed that digital media:
 
@@ -99,54 +101,10 @@ This perspective challenges simplistic narratives of innovation and disruption, 
 
 ## Key publications
 
-These publications represent the main outputs and research directions developed within *Le dinamiche digitali della rifunzionalizzazione* (Università di Messina, 2021–2023).
+These publications represent the main outputs of *Le dinamiche digitali della rifunzionalizzazione* (Università di Messina, 2021–2023).
 
----
+{% include pub-list.html tag="messina" sort="year" %}
 
-### • From Virtual Reality to Augmented Reality: Devices, Bodies, Places and Relationships  
-**M. Centorrino, J. Condemi, L. Di Paola, C. Ferrigno**  
-*IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)*, Bari, 2021.  
-doi: 10.1109/ISMAR-Adjunct54149.2021.00011  
-🔗 <https://doi.org/10.1109/ISMAR-Adjunct54149.2021.00011>  
+## Conference presentations
 
----
-
-### • Nuovi spazi immaginari: realtà virtuale e realtà aumentata tra aree museali e arte contemporanea  
-**M. Centorrino, L. Di Paola**  
-in *Orizzonti Medi-terranei*, Franco Angeli, 2022, pp. 133–149.  
-🔗 <https://hdl.handle.net/11570/3239638>  
-
----
-
-### • L’opera d’arte nell’era della sua colonizzazione. I rischi del Metaverso  
-**M. Centorrino, L. Di Paola**  
-*Im@go. A Journal of the Social Imaginary*, n.19, 2022, pp. 195–209.  
-🔗 <https://riviste.unime.it/index.php/IMAGO/it/article/view/3583>  
-
----
-
-### • Conoscere il metaverso: device, corpi, luoghi e relazioni  
-**M. Centorrino, L. Di Paola, J. Condemi, C. Ferrigno**  
-*Complessità*, Rivista del Centro Studi Internazionale di Filosofia della Complessità “Edgar Morin”, n.1, 2023, pp. 34–72.  
-🔗 <https://iris.unime.it/handle/11570/3250913>  
-
----
-
-### • Dalla Chickie-Run alla challenge di Casal Palocco: piattaforme, content creator e immaginari  
-**M. Centorrino, L. Di Paola**  
-*Im@go. A Journal of the Social Imaginary*, 2023, pp. 297–313.  
-🔗 <https://riviste.unime.it/index.php/IMAGO/it/article/view/4071>  
-
----
-
-### • La platformizzazione dell’esperienza ciclistica: i casi Zwift e Strava  
-**M. Tirino, L. Di Paola, S. Castellano**  
-in *Bici e società. Pratiche e culture di velomobilità*, Franco Angeli, 2024, pp. 113–138.  
-🔗 <https://hdl.handle.net/11386/4863874>  
-
----
-
-### • Il mondo nuovo del Metaverso. Visioni, possibilità e disastri  
-**L. Di Paola**  
-in *Il Metaverso. Profili strutturali, socio-mediologici, economici e giuridici*, Mimesis, 2025, pp. 123–138.  
-🔗 <https://www.mimesisedizioni.it/libro/9791222323756>  
+{% include talk-list.html tag="messina" %}

@@ -86,15 +86,12 @@ I adopt a comparative and transnational approach, connecting historical media an
 
 Over 50 peer-reviewed publications (published or accepted), including 29 journal articles (3 accepted) and 24 book chapters (1 accepted), as of December 2026.
 
-- ★ **L’inafferrabile medium. Una cartografia delle teorie del fumetto dagli anni Venti a oggi**  
-  Alessandro Polidoro Editore, 2019.
-- *Panics in Comics. Moral Regulation, Media Change, and Cultural Conflict in Italy (1950s–Present)*  
-  Monograph manuscript in peer review, Leuven University Press (series *Studies in European Comics and Graphic Novels*).
+**Monograph in peer review:** *Panics in Comics. Moral Regulation, Media Change, and Cultural Conflict in Italy (1950s–Present)*  
+  Leuven University Press (series *Studies in European Comics and Graphic Novels*).
 
-Selected recent articles:
-- **Di Paola, L.** (2026). Comics, moral panic and cultural regulation in Italy: The anti-comics movement of the 1950s. *Journal of Italian Cinema & Media Studies*, 14(1), 53–70.
-- **Di Paola, L.** (accepted). Playing with the Other: Race, Spectacle, and Visual Pedagogy in *Corriere dei Piccoli*, 1908–1910. *Image & Narrative*.
-- **Di Paola, L.** (accepted). Pioneers, Shamans, and Chamomile: A Critical Genealogy of the Italian Western Comic. *Inks: The Journal of the Comics Studies Society*.
+Selected publications:
+
+{% include pub-list.html selected=true sort="year" %}
 
 For the complete list, see the [Publications](/publications/) page.
 

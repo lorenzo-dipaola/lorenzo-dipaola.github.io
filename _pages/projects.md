@@ -1,23 +1,11 @@
 ---
-title: "Projects"
+title: "Projects and research lines"
 permalink: /projects/
 author_profile: true
 ---
 
+My research is organised around one funded project, one completed project and three long-term research lines. Each page presents the questions, the main results, the related publications and the talks.
 
+{% include project-cards.html %}
 
-## Current Projects
-- **[ViVo – Visualising Voices](/projects/vivo/)**  
-  *(FNRS-funded project, Université libre de Bruxelles)*
-
----
-
-## Completed Projects
-- **[Le dinamiche digitali della rifunzionalizzazione](/projects/rifunzionalizzazione/)**  
-  *(Università di Messina, 2021–2023)*
-
----
-
-## Exploratory & Independent Research
-- **[Sports, Media & Comics](/projects/sport/)**  
-  *Independent research line on the intersections between sports cultures, media ecologies, and verbo-visual narratives.*
+My work is developed within national and international research networks on comics studies and media studies: see [Research networks](/research-networks/).

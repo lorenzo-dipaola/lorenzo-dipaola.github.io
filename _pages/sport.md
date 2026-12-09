@@ -1,6 +1,8 @@
 ---
 layout: single
 title: Sports, Media & Comics
+line: sport
+line_label: "Research line"
 permalink: /projects/sport/
 author_profile: true
 ---
@@ -20,7 +22,9 @@ The guiding hypothesis is that the **mediatisation of sport** is not only a cont
 
 ## Sport as a Media Imaginary and Narrative Laboratory
 
-![](/images/sport1.jpg)
+![Cover of La Domenica del Corriere, 9 July 1963, showing footballers such as Pelé, Altafini and Suárez with price tags, a satire of the transfer market](/images/sport1.jpg)
+
+*La Domenica del Corriere, 9 July 1963: footballers as commodities on the transfer market.*
 
 Sport has long produced a dense symbolic repertoire of heroes, rituals, emotions, and collective myths. At the same time, it has played a central role in shaping the evolution of mass media.  
 Its spectacular nature — grounded in bodily exceptionality and the unpredictability of live performance — found in comics, illustration, and popular print culture a privileged laboratory for experimenting with new narrative forms.
@@ -29,7 +33,9 @@ Before the rise of television, sports-themed comics oscillated between heroic ad
 
 ## Athletic Celebrity and Mediatization
 
-![](/images/sport3.jpg)
+![Cover of a Carnera comic book, «Il moro maledetto», with the boxer posing bare-chested](/images/sport3.jpg)
+
+*Primo Carnera as a comics hero: cover of the series* Carnera, *«Il moro maledetto».*
 
 This research also explores how athletic fame is produced, circulated, and reconfigured over time, drawing on sports sociology, celebrity studies, and mediology.  
 The modern athlete becomes a celebrity when their body and image circulate as narrative, affective, and commercial objects — symbolic entities shaped by media grammars and audience expectations.
@@ -38,7 +44,9 @@ The project examines how sports figures have been mobilised as symbols of nation
 
 ## Athletic Bodies, Spectacle, and Cross-Media Storytelling
 
-![](/images/sport2.jpg)
+![A page of Il Calcio Illustrato combining Carmelo Silva’s drawn reconstructions of Italy–Brazil (1938 World Cup) with match photographs](/images/sport2.jpg)
+
+*Carmelo Silva’s* disegnate *of Italy–Brazil (1938 World Cup) beside match photographs in* Il Calcio Illustrato.
 
 A core focus concerns the athletic body as a symbolic and narrative surface: a body that can be celebrated, spectacularised, normalised, or framed as extraordinary.  
 Analysing comics, illustrated biographies, print journalism, film, and television reveals how athletes are continually reinscribed within evolving regimes of visibility — from pedagogical youth magazines to hyper-realistic digital sports docu-series.
@@ -47,7 +55,9 @@ Television, in particular, transformed sports storytelling by introducing a grea
 
 ## Genealogies of Sports Storytelling: From Comics to Sport-Series
 
-![](/images/sport4.jpg)
+![A comics page about the cyclist Gino Bartali, «Gli è tutto sbagliato! Gli è tutto da rifare!», text by F. Manocchia, art by S. Toppi](/images/sport4.jpg)
+
+*Gino Bartali in comics: «Gli è tutto sbagliato, gli è tutto da rifare!», text by F. Manocchia, art by S. Toppi.*
 
 A central aim of this research is to reconstruct a media genealogy of sports narration:
 
@@ -100,27 +110,8 @@ This project positions sports narratives as a key observatory for understanding 
 
 ## Key Publications
 
-- **Di Paola, L.** (2026). Calcio e fumetto: la *disegnata* dalla carta al digitale. *Eracle. Journal of Sport and Social Sciences*, 9(1).  
-  [Full text (PDF)](/files/Di_Paola_2026_Eracle_calcio-e-fumetto.pdf)
+{% include pub-list.html tag="sport" sort="year" %}
 
-- Tirino, M., **Di Paola, L.**, & Castellano, S. (2026). L’abito del campione. Celebrity sportiva e modernizzazione di consumi e stili di vita nelle serie di caroselli Facis (1961–1975). In G. Landrini & F. Zecca (eds.), *Sorrisi e consumi. Divismo, pubblicità e stili di vita nell’Italia del boom economico* (pp. 285–299). Venice: Marsilio.
+## Conference Presentations
 
-- **Di Paola, L.** (2025). For a Fistful of Fame: Carnera at the Intersection of Sports and Entertainment. *Mediascapes Journal*, 25(1), 131–144.  
-  [Full text (open access)](https://rosa.uniroma1.it/rosa03/mediascapes/article/view/19101)
-
-- **Di Paola, L.** (2024). Pedalate virtuali. Il caso Zwift. In M. Tirino, P. Russo & S. Castellano (eds.), *L’atleta digitale. Pratiche, narrazioni, scenari* (pp. 93–102). Florence: editpress.
-
-- Tirino, M., **Di Paola, L.**, & Castellano, S. (2024). La platformizzazione dell’esperienza ciclistica. I casi Zwift e Strava. In P. Landri (ed.), *Bici & società. Pratiche e culture di velomobilità* (pp. 113–138). Milan: FrancoAngeli.  
-  [Repository record](https://hdl.handle.net/11386/4863874)
-
-- **Di Paola, L.** (2023). Sport e fumetto, il panorama italiano. In L. Bifulco, A. Formisano, G. Panico & M. Tirino (eds.), *Sport e comunicazione nell’era digitale. Media, processi, attori* (pp. 68–73). Milan: FrancoAngeli.  
-  [Publisher page](https://www.francoangeli.it/Libro/Sport-e-comunicazione-nell%27era-digitale-Media,-processi,-attori?Id=28505)
-
-### Conference Presentations
-
-- **“Genealogie del racconto sportivo mediale: dal *Corriere dei Ragazzi* alle Sport-Series”**  
-  *Popular Cultures*, Università di Messina, October 2025
-    [Download presentation (PDF)](/files/CDR.pdf)
-
-
-
+{% include talk-list.html tag="sport" %}

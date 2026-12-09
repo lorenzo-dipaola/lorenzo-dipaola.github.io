@@ -1,52 +1,31 @@
 ---
 layout: single
-title: "Comics Studies and Media Ecology"
-description: "Academic website of Lorenzo Di Paola, FNRS postdoctoral researcher at Université libre de Bruxelles. Research on comics studies, media ecology, visual culture, and cultural sociology."
+title: "Lorenzo Di Paola"
+description: "Academic website of Lorenzo Di Paola, F.R.S.–FNRS postdoctoral researcher at the Université libre de Bruxelles. Research on comics studies, media ecology, visual culture and cultural sociology."
 permalink: /
 author_profile: true
 ---
 
-### ◉ Where I start from
+<div class="home-hero" markdown="1">
+<p class="home-hero__lead">I am an F.R.S.–FNRS postdoctoral researcher at the Université libre de Bruxelles. I study comics and illustrated periodicals as <strong>media environments</strong>: how popular forms, cultural industries and educational institutions interact, generating conflicts, moral panics and long-term transformations.</p>
 
-My research trajectory began with an interest in comics, understood not as a specialised genre or a self-contained language, but as an anomalous cultural object: a popular and often marginal medium, historically positioned at the crossroads of education, entertainment, and symbolic power.
+<p class="home-hero__links"><a href="/research/">Research profile</a> <a href="/publications/">Publications</a> <a href="/cv/">CV</a> <a href="mailto:lorenzo.di.paola@ulb.be">Contact</a></p>
+</div>
 
-Working on Italian comics and their relationships with journalism, children’s publishing, cinema, and television, my focus gradually shifted from individual works to the **media contexts** in which they are produced, circulated, and interpreted.
+## Projects and research lines
 
----
+{% include project-cards.html %}
 
-### ◎ Media as environments
+## Selected recent publications
 
-This shift led me to mediology and media ecology, which I use to analyse media not simply as technologies or channels, but as **cultural environments**: complex systems that organise perception, structure social practices, and contribute to the symbolic regulation of modern societies.
+{% include pub-list.html selected=true sort="year" limit=5 %}
 
-From this perspective, comics provide a concrete entry point for examining how popular forms, cultural industries, and educational institutions interact, generating conflicts, compromises, and long-term transformations.
+<p class="home-section-more"><a href="/publications/">All publications →</a></p>
 
----
+**Forthcoming monograph (in peer review):** *Panics in Comics: Moral Regulation, Media Change, and Cultural Conflict in Italy (1950s–Present)*, Leuven University Press.
 
-### ⟳ Continuity, remediation, history
+## Recent talks
 
-A consistent line in my work concerns the continuity and transformation of cultural forms. Through a historical and media-archaeological approach, I examine how many dynamics commonly attributed to digital media — from seriality to participatory practices, and from moral anxieties to generational conflicts — have deep roots in twentieth-century media culture.
+{% include talk-list.html limit=4 %}
 
-Rather than a sequence of radical breaks, media change appears as a process of **reconfiguration**, in which existing forms are adapted, displaced, and remediated over time.
-
----
-
-### ⚑ Crisis, moral panics, regulation
-
-In recent years, my research has increasingly focused on **moral panics**, censorship practices, and generational conflicts accompanying the emergence of new media. I approach these phenomena not as irrational reactions or merely repressive mechanisms, but as moments of crisis in which educational expectations, social fears, and attempts at symbolic governance become visible.
-
-In this sense, media panics function as sensitive indicators of the tensions shaping the relationship between culture, technology, and authority.
-
----
-
-### ▣ Current research
-
-I am currently an FNRS Postdoctoral Researcher at the Université libre de Bruxelles, where I lead the project  
-**[ViVo – Visualising Voices](/projects/vivo/)**, devoted to the study of the remediation of orality in early illustrated children’s periodicals, with a particular focus on *Corriere dei Piccoli* (1908–1931).
-
-Alongside this project, I am completing the monograph *Panics in Comics* (manuscript in peer review with Leuven University Press), which examines the moral regulation of comics in post-war Italy.
-
----
-
-### → In brief
-
-Overall, my work aims to understand media change not through narratives of rupture or progress, but by tracing the slow, uneven, and often conflictual trajectories through which cultural forms persist, transform, and continue to produce meaning.
+<p class="home-section-more"><a href="/talks/">All talks →</a></p>

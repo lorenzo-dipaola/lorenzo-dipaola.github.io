@@ -1,0 +1,133 @@
+/* ==========================================================================
+   Site customisations (palette, typography, lists, cards)
+   One accent colour for the whole site; each research line has its own
+   colour, used only for thin bars, labels and card borders.
+   ========================================================================== */
+
+:root {
+  --accent: #9b2c24;            /* brick red: links, active states */
+  --accent-hover: #6e1d17;
+  --ink: #1f2328;
+  --muted: #5b636b;
+  --paper: #fbfaf7;
+  --rule: #e4e1da;
+  --line-vivo: #c2410c;
+  --line-panics: #9f1239;
+  --line-digital: #1d4ed8;
+  --line-sport: #15803d;
+  --line-messina: #6d28d9;
+  --global-link-color: var(--accent);
+  --global-link-color-hover: var(--accent-hover);
+  --global-link-color-visited: var(--accent);
+  --global-text-color: var(--ink);
+}
+html[data-theme="dark"] {
+  --accent: #f0a59d;
+  --accent-hover: #ffd0ca;
+  --ink: #f1f1f1;
+  --muted: #c9c9c9;
+  --paper: #3d3d3d;
+  --rule: #5a5a5a;
+  --line-vivo: #fb923c;
+  --line-panics: #fb7185;
+  --line-digital: #93b4ff;
+  --line-sport: #4ade80;
+  --line-messina: #c4b5fd;
+  --global-link-color: var(--accent);
+  --global-link-color-hover: var(--accent-hover);
+  --global-link-color-visited: var(--accent);
+}
+
+$heading-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+
+.page__content, .page__title { color: var(--ink); }
+.page__title, .page__content h1, .page__content h2, .page__content h3,
+.author__name, .home-hero__title {
+  font-family: $heading-serif;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+.page__content h2 {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: .3em;
+}
+.page__content a { text-underline-offset: 2px; }
+.page__content p, .page__content li { line-height: 1.6; }
+
+/* Sidebar link list toggle */
+.author__urls-wrapper .btn { font-size: .8em; }
+
+/* ---------- publication and talk lists ---------- */
+.pub-list, .talk-list { list-style: none; margin: 0 0 1.5em; padding: 0; }
+.pub, .talk {
+  margin: 0 0 1em;
+  padding-left: .9em;
+  border-left: 2px solid var(--rule);
+  font-size: .95em;
+}
+.pub__star { color: var(--accent); }
+.pub__en, .talk__detail {
+  display: block;
+  color: var(--muted);
+  font-size: .9em;
+}
+.pub__en { font-style: italic; }
+.pub__links { display: block; font-size: .85em; margin-top: .15em; }
+.pub__links a { margin-right: .9em; font-weight: 600; }
+.talk__with { color: var(--muted); }
+
+.pub-filter { display: flex; flex-wrap: wrap; gap: .4em; align-items: center; margin: 1em 0 1.5em; font-size: .85em; }
+.pub-filter__label { color: var(--muted); margin-right: .3em; }
+.pub-filter__btn {
+  border: 1px solid var(--rule); background: transparent; color: var(--ink);
+  border-radius: 999px; padding: .25em .8em; cursor: pointer;
+}
+.pub-filter__btn:hover { border-color: var(--accent); }
+.pub-filter__btn.is-active { background: var(--accent); border-color: var(--accent); color: #fff; }
+html[data-theme="dark"] .pub-filter__btn.is-active { color: #222; }
+
+/* ---------- research line label on project pages ---------- */
+.line-label {
+  display: inline-block; margin: 0 0 .4em; padding-left: .6em;
+  border-left: 4px solid var(--line-color, var(--accent));
+  font-size: .75em; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+}
+.line--vivo { --line-color: var(--line-vivo); }
+.line--panics { --line-color: var(--line-panics); }
+.line--digital { --line-color: var(--line-digital); }
+.line--sport { --line-color: var(--line-sport); }
+.line--messina { --line-color: var(--line-messina); }
+
+/* ---------- cards (home and Projects page) ---------- */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.1em; margin: 1em 0 2em; padding: 0; list-style: none; }
+.card {
+  display: flex; flex-direction: column;
+  border: 1px solid var(--rule); border-top: 4px solid var(--line-color, var(--accent));
+  border-radius: 4px; background: var(--paper); overflow: hidden;
+}
+.card__img { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; display: block; border-bottom: 1px solid var(--rule); }
+.card__body { padding: .8em 1em 1em; }
+.card__kicker { font-size: .65em; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 .3em; }
+.card__title { font-family: $heading-serif; font-size: 1.05em; margin: 0 0 .4em; line-height: 1.3; }
+.card__title a { color: var(--ink); text-decoration: none; }
+.card__title a:hover { color: var(--accent); }
+.card__text { font-size: .8em; color: var(--muted); margin: 0; line-height: 1.5; }
+
+/* ---------- home ---------- */
+.home-hero { margin: 0 0 1.5em; }
+.home-hero__lead { font-size: 1.15em; line-height: 1.55; }
+.home-hero__links { font-size: .9em; }
+.home-hero__links a { margin-right: 1.2em; font-weight: 600; }
+.home-section-more { font-size: .9em; font-weight: 600; }
+
+/* figure captions written as an italic paragraph under an image */
+.page__content img + em, .page__content p > img + em { display: block; }
+
+/* Mobile "Profiles & contact" toggle: readable outlined button in the accent colour */
+.author__urls-wrapper .btn--inverse {
+  color: var(--accent) !important;
+  border: 1px solid var(--accent) !important;
+  background: transparent;
+  font-weight: 600;
+  &:hover { color: #fff !important; background: var(--accent); }
+}

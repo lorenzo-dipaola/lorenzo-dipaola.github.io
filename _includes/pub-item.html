@@ -1,0 +1,6 @@
+{%- comment -%} One publication from _data/publications.yml. Pass pub=item. {%- endcomment -%}
+<li class="pub" data-type="{{ include.pub.type }}" data-tags="{{ include.pub.tags | join: ' ' }}">
+  {% if include.pub.selected %}<span class="pub__star" title="Selected publication">★</span> {% endif %}{{ include.pub.citation | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+  {%- if include.pub.en %}<span class="pub__en">{{ include.pub.en }}</span>{% endif %}
+  {%- if include.pub.links %}<span class="pub__links">{% for l in include.pub.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</span>{% endif %}
+</li>
