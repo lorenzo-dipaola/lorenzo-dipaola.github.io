@@ -107,7 +107,7 @@ These publications represent the main outputs and research directions developed 
 **M. Centorrino, J. Condemi, L. Di Paola, C. Ferrigno**  
 *IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)*, Bari, 2021.  
 doi: 10.1109/ISMAR-Adjunct54149.2021.00011  
-🔗 <https://ieeexplore.ieee.org/abstract/document/9585871>  
+🔗 <https://doi.org/10.1109/ISMAR-Adjunct54149.2021.00011>  
 
 ---
 
@@ -121,7 +121,7 @@ in *Orizzonti Medi-terranei*, Franco Angeli, 2022, pp. 133–149.
 ### • L’opera d’arte nell’era della sua colonizzazione. I rischi del Metaverso  
 **M. Centorrino, L. Di Paola**  
 *Im@go. A Journal of the Social Imaginary*, n.19, 2022, pp. 195–209.  
-🔗 <https://cab.unime.it/journals/index.php/IMAGO/article/view/3583>  
+🔗 <https://riviste.unime.it/index.php/IMAGO/it/article/view/3583>  
 
 ---
 
@@ -135,7 +135,7 @@ in *Orizzonti Medi-terranei*, Franco Angeli, 2022, pp. 133–149.
 ### • Dalla Chickie-Run alla challenge di Casal Palocco: piattaforme, content creator e immaginari  
 **M. Centorrino, L. Di Paola**  
 *Im@go. A Journal of the Social Imaginary*, 2023, pp. 297–313.  
-🔗 <https://cab.unime.it/journals/index.php/IMAGO/article/view/4071>  
+🔗 <https://riviste.unime.it/index.php/IMAGO/it/article/view/4071>  
 
 ---
 

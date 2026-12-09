@@ -6,8 +6,18 @@ author_profile: true
 ---
 
 
-This research line investigates the intersections between sports, media, and verbo-visual narratives, focusing on how athletic bodies, sporting practices, and celebrity cultures have been represented, spectacularised, and symbolically negotiated across different media ecologies.  
-The project aims to reconstruct a long-term, critical genealogy of sports storytelling, tracing continuities and ruptures from early illustrated journalism to contemporary digital platforms.
+This research line investigates the intersections between sports, media, and verbo-visual narratives, focusing on how athletic bodies, sporting practices, and celebrity cultures have been represented, spectacularised, and symbolically negotiated across different media ecologies.
+
+Sport and comics share a double origin. Both are products of modern, industrial and urban society and of the cultural industry, yet both draw on much older practices of ritual, education and myth-making. Following Elias and Dunning, modern sport can be read as part of a civilising process that turned violence into regulated competition; the media, from the illustrated press to television and digital platforms, then turned that competition into narrative, spectacle and commodity.
+
+The project reconstructs a long-term, critical genealogy of sports storytelling, tracing continuities and ruptures across four media environments:
+
+- **illustrated print and comics**, where athletes become heroes and archetypes, and where forms such as Carmelo Silva’s *disegnata* fix the iconography of football;
+- **television and advertising**, where sports celebrities become testimonials of consumption and lifestyles in the Italy of the economic boom;
+- **digital platforms**, where training, performance and fandom are datafied, gamified and shared;
+- **collectable digital objects**, where historical sports images are converted into NFTs, raising new questions about memory, value and ownership.
+
+Across these environments, the research asks how sport produces icons, myths and collective memories, how fandom and consumption take shape around them, and how each new medium reorganises what came before rather than replacing it.
 
 ## Sport as a Media Imaginary and Narrative Laboratory
 
@@ -49,6 +59,18 @@ A central aim of this research is to reconstruct a media genealogy of sports nar
 
 This genealogy is not linear. Instead, it reveals recurrences and transformations: many narrative logics typical of comics — episodic rhythm, character construction, visual montage, pedagogical tone — persist today in streaming sport-series that blend backstage access, interviews, data, chronicle, and memory.
 
+## The *Disegnata*: Football Drawn from Paper to Digital
+
+A case study of this genealogy is the *disegnata*, the drawn reconstruction of a goal or a key action created by Carmelo Silva for the Italian sports press. Before television replays, the *disegnata* fixed the decisive moment of a match in a single image, building icons, myths and collective memories and feeding the rituals of football fandom.
+
+The research follows the *disegnata* from print to the digital present, where historical drawings are re-issued as NFTs and digital collectables. This passage raises questions about the value of sports images in the age of technical reproducibility: between identity and nostalgia on one side and programmed scarcity, collecting and financial speculation on the other. The *disegnata* shows how sports comics work as a narrative and identity laboratory, mirroring the shifts of the media landscape from the print era to the current digital phase.
+
+## Sports Celebrity, Advertising and Consumption
+
+Television turned sports celebrity from distant legend into familiar icon, and laid the ground for the triangle linking sport, media and sponsors. Within this framework, the research examines how athletes were used as testimonials in Italian television advertising during the economic boom.
+
+The case of the Facis clothing brand and its *Carosello* series (1961–1975), culminating in the series *Campioni sportivi* (1974–1975), shows how sports champions were enlisted to promote ready-to-wear menswear, standard sizes and a modern lifestyle. The values associated with sport, such as dynamism, discipline and success, were transferred to a new urban middle class of consumers, turning the champion’s body into a model for everyday elegance.
+
 ## Toward an Integrated Model: Sport as Media Ecology
 
 The theoretical framework is rooted in media ecology:  
@@ -71,10 +93,20 @@ This project positions sports narratives as a key observatory for understanding 
 
 ## Key Publications
 
-- **Di Paola, L. (2025). *For a Fistful of Fame: Carnera at the Intersection of Sports and Entertainment*. Mediascapes Journal, 25(1), 131–144.**  
+- **Di Paola, L.** (2026). Calcio e fumetto: la *disegnata* dalla carta al digitale. *Eracle. Journal of Sport and Social Sciences*, 9(1).  
+  [Full text (PDF)](/files/Di_Paola_2026_Eracle_calcio-e-fumetto.pdf)
+
+- Tirino, M., **Di Paola, L.**, & Castellano, S. (2026). L’abito del campione. Celebrity sportiva e modernizzazione di consumi e stili di vita nelle serie di caroselli Facis (1961–1975). In G. Landrini & F. Zecca (eds.), *Sorrisi e consumi. Divismo, pubblicità e stili di vita nell’Italia del boom economico* (pp. 285–299). Venice: Marsilio.
+
+- **Di Paola, L.** (2025). For a Fistful of Fame: Carnera at the Intersection of Sports and Entertainment. *Mediascapes Journal*, 25(1), 131–144.  
   [Full text (open access)](https://rosa.uniroma1.it/rosa03/mediascapes/article/view/19101)
 
-- **Di Paola, L. (2023). “Sport e fumetto, il panorama italiano”. In Bifulco L., Formisano A., Panico G., Tirino M. (a cura di), *Sport e comunicazione nell’era digitale. Media, processi, attori*, pp. 68–73. Milano: FrancoAngeli.**  
+- **Di Paola, L.** (2024). Pedalate virtuali. Il caso Zwift. In M. Tirino, P. Russo & S. Castellano (eds.), *L’atleta digitale. Pratiche, narrazioni, scenari* (pp. 93–102). Florence: editpress.
+
+- Tirino, M., **Di Paola, L.**, & Castellano, S. (2024). La platformizzazione dell’esperienza ciclistica. I casi Zwift e Strava. In P. Landri (ed.), *Bici & società. Pratiche e culture di velomobilità* (pp. 113–138). Milan: FrancoAngeli.  
+  [Repository record](https://hdl.handle.net/11386/4863874)
+
+- **Di Paola, L.** (2023). Sport e fumetto, il panorama italiano. In L. Bifulco, A. Formisano, G. Panico & M. Tirino (eds.), *Sport e comunicazione nell’era digitale. Media, processi, attori* (pp. 68–73). Milan: FrancoAngeli.  
   [Publisher page](https://www.francoangeli.it/Libro/Sport-e-comunicazione-nell%27era-digitale-Media,-processi,-attori?Id=28505)
 
 ### Conference Presentations

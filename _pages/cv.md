@@ -84,7 +84,7 @@ I adopt a comparative and transnational approach, connecting historical media an
 
 ## Publications
 
-Over 50 peer-reviewed publications (published or accepted), including 28 journal articles (3 accepted) and 24 book chapters (1 accepted), as of December 2026.
+Over 50 peer-reviewed publications (published or accepted), including 29 journal articles (3 accepted) and 24 book chapters (1 accepted), as of December 2026.
 
 - ★ **L’inafferrabile medium. Una cartografia delle teorie del fumetto dagli anni Venti a oggi**  
   Alessandro Polidoro Editore, 2019.
