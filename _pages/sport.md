@@ -8,16 +8,15 @@ author_profile: true
 
 This research line investigates the intersections between sports, media, and verbo-visual narratives, focusing on how athletic bodies, sporting practices, and celebrity cultures have been represented, spectacularised, and symbolically negotiated across different media ecologies.
 
-Sport and comics share a double origin. Both are products of modern, industrial and urban society and of the cultural industry, yet both draw on much older practices of ritual, education and myth-making. Following Elias and Dunning, modern sport can be read as part of a civilising process that turned violence into regulated competition; the media, from the illustrated press to television and digital platforms, then turned that competition into narrative, spectacle and commodity.
+Sport and comics share a double birth. Both are products of modern society, bound to industrialisation, urbanisation and the rise of the masses: the first comics character, the Yellow Kid, appears in 1895, the modern Olympic Games in 1896. Both rest on a spectacular root and developed within the logics of the cultural industry, not only as commodities but as machines for building collective mythologies. Both, finally, went through a process of regulation and standardisation: modern sport codified older games into rule-bound disciplines, comics codified older forms of figural storytelling into the standards of the American newspaper.
 
-The project reconstructs a long-term, critical genealogy of sports storytelling, tracing continuities and ruptures across four media environments:
+Despite these shared roots, sports comics have long remained marginal in research: they belong fully neither to the history of sport nor to the history of comics, and risk being overlooked by both. This research line addresses that gap, focusing on the Italian context and combining three perspectives:
 
-- **illustrated print and comics**, where athletes become heroes and archetypes, and where forms such as Carmelo Silva’s *disegnata* fix the iconography of football;
-- **television and advertising**, where sports celebrities become testimonials of consumption and lifestyles in the Italy of the economic boom;
-- **digital platforms**, where training, performance and fandom are datafied, gamified and shared;
-- **collectable digital objects**, where historical sports images are converted into NFTs, raising new questions about memory, value and ownership.
+- a **historical** analysis of how sport and comics have shaped each other, from the first sports illustrations to the digital era;
+- a **socio-cultural** analysis of how comics and illustration build the collective imaginary, the epic of sport, identification and fandom;
+- a **mediological** analysis of how this relationship adapts to changing communication technologies, up to digital convergence.
 
-Across these environments, the research asks how sport produces icons, myths and collective memories, how fandom and consumption take shape around them, and how each new medium reorganises what came before rather than replacing it.
+The guiding hypothesis is that the **mediatisation of sport** is not only a contemporary phenomenon but a long-term process, in which each new medium redefines how sport is perceived, told and consumed. Comics and illustration played a decisive role in the passage of football from competitive discipline to cultural, commercial and spectacular phenomenon, anticipating narrative forms later developed by television and, today, by social media.
 
 ## Sport as a Media Imaginary and Narrative Laboratory
 
@@ -61,9 +60,13 @@ This genealogy is not linear. Instead, it reveals recurrences and transformation
 
 ## The *Disegnata*: Football Drawn from Paper to Digital
 
-A case study of this genealogy is the *disegnata*, the drawn reconstruction of a goal or a key action created by Carmelo Silva for the Italian sports press. Before television replays, the *disegnata* fixed the decisive moment of a match in a single image, building icons, myths and collective memories and feeding the rituals of football fandom.
+The central case study of this line is the *disegnata*, the drawn reconstruction of goals and key actions created by **Carmelo Silva**. The ground had been prepared by illustrated sports journalism, from *Lo Sport Illustrato* (1886) to the illustrated supplement of *La Gazzetta dello Sport* (1913). Silva’s work begins in the 1930s, when Fascism turned football into the showcase of national sport, culminating in the 1934 World Cup, and when the press and radio told sport as an epic in need of heroes.
 
-The research follows the *disegnata* from print to the digital present, where historical drawings are re-issued as NFTs and digital collectables. This passage raises questions about the value of sports images in the age of technical reproducibility: between identity and nostalgia on one side and programmed scarcity, collecting and financial speculation on the other. The *disegnata* shows how sports comics work as a narrative and identity laboratory, mirroring the shifts of the media landscape from the print era to the current digital phase.
+From the late 1930s Silva drew goals for *Il Calcio Illustrato*, *La Gazzetta dello Sport* and *Guerin Sportivo*, and illustrated the Panini *Almanacco illustrato del calcio* from 1939 to 1993. At a time when matches could be followed only live or on the radio, the *disegnata* worked as a **moviola *ante litteram***: it translated the words of radio commentators into images and the kinaesthetic language of football into an iconic visual narrative. With a few lines, dotted trajectories and letters marking the progression of play, these drawings close to comics invite readers to animate the action in their minds, and turn players into celebrities. As Candido Cannavò wrote, Silva was “our first television”.
+
+The *disegnata* is therefore not an isolated form but part of a media ecosystem with radio and the sports press. It helped define visual codes and narrative strategies, the dissection and replay of the action, that television would later develop in the moviola and in sports analysis programmes. Followers such as Giuliano Giovetti, who drew thousands of moviole for *La Gazzetta dello Sport* from 1978, Paolo Samarelli and Simone Baruffi kept the practice alive in the television age. Its survival depends on a specific experience of memory: if television highlights capture the instant, the *disegnata* lets readers rediscover it, slow it down and charge it with affective and symbolic meaning, feeding the small rituals that bind fans and generations together.
+
+In the digital mediascape, the *disegnata* changes function again. It is remediated from a tool of sports documentation into a nostalgic artefact, an object of cult and merchandising for football fandom, circulating on social networks and, through projects such as *goldisegnati.com*, converted into NFTs. This last passage raises open questions: will the value of digitised *disegnate* lie in their capacity to hand down sporting and visual memory, or will they become one more volatile asset in a speculative market?
 
 ## Sports Celebrity, Advertising and Consumption
 
