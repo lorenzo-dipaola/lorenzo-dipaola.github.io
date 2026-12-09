@@ -32,9 +32,11 @@ With Giorgio Busi Rizzi, I study *L’Indicatore della stampa periodica*, the Ca
 
 The article in *Pandemos* (2026) compares Cino Del Duca’s weeklies *L’Intrepido* in Italy and *L’Intrépide* in France between 1948 and 1952. Taking the editorial device (format, periodicity, colour, layout, legal constraints, distribution) as the unit of analysis, it shows how one narrative repertoire was reconfigured for two environments: an institutionalised system of control in France, after the 1949 law on youth publications, and a discursive, intermittent regulation in Italy. Circulation appears less as the transfer of stable works than as their adaptation to a host device, driven by ecological rationality rather than strategic planning.
 
-## Artificial intelligence and the aura
+## Artificial intelligence and the artist’s “sweat”
 
-The chapter “Il sudore dell’artista e il furto d’aura” (Meltemi, 2026) extends the perspective to the present, reading the reactions to artificial intelligence in the Italian comics field as a media panic.
+“Il sudore dell’artista e il furto d’aura” (Meltemi, 2026) brings the same framework to the present. It reads the reactions of Italian cartoonists to generative AI as a sectoral panic, in which the professionals involved are at once the audience, the producers and the amplifiers of the alarm. The corpus covers 2022–2024: 16 articles on the news site *Fumettologica*, 179 comments on the Facebook posts that relaunched them, and 10 high-interaction posts from the Facebook group *Fumettoso* with 1,422 comments. A third section follows how the debate was turned into regulatory demands, from Lorenzo Ceccotti’s (LRNZ) manifestos to the European Guild for Artificial Intelligence Regulation (EGAIR) and the EU AI Act.
+
+The recurring appeal to the artist’s “sweat”, read through Philippe Marion’s notion of *graphiation*, works as a criterion of professional legitimacy that separates human from automated production. It defends not only a romantic idea of creativity but a fragile economic and professional balance. The difference from the historical panics is that the demand is no longer mainly censorial but infrastructural: it concerns datasets, algorithms, traceability and access. In this case comics act both as a sensor and as a laboratory, because authorship has always been unstable in a medium shaped by individual, collective and industrial production.
 
 ## Publications
 
