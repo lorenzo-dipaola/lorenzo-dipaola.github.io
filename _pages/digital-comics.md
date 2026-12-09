@@ -9,8 +9,8 @@ author_profile: true
 This research line reconstructs a **genealogy of digital comics**. Rather than treating digital comics as a break with print, it situates them historically and in relation to the media that feed them and are fed by them, from the first computer-made comics of the 1980s to webcomics, platforms and transmedia franchises. Most of this work is co-authored with Giorgio Busi Rizzi.
 
 <figure>
-  <img src="/images/digital-readers.jpg" alt="Four panels of young readers, from a paper comic magazine to a computer screen and a tablet">
-  <figcaption>From paper to screen: four generations of comics readers.</figcaption>
+  <img src="/images/digital-readers.jpg" alt="AI-generated image in four panels: young readers moving from a paper comic magazine to a computer screen and a tablet">
+  <figcaption>From paper to screen. AI-generated image, from G. Busi Rizzi and L. Di Paola, “<a href="https://elephantandcastle.unibg.it/index.php/eac/article/view/456">Tous les garçons et les filles de mon âge?</a>”, <em>Elephant &amp; Castle</em>, 30 (2023).</figcaption>
 </figure>
 
 ## An archaeology of early digital comics

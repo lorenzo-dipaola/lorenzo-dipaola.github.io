@@ -179,6 +179,8 @@
   links:
   - label: Journal page
     url: https://elephantandcastle.unibg.it/index.php/eac/article/view/456
+  tags:
+  - digital
 - type: article
   year: 2023
   status: published
