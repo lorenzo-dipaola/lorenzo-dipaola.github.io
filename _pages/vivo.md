@@ -2,6 +2,8 @@
 layout: single
 title: "ViVo – Visualising Voices"
 description: "ViVo (Visualising Voices) is a research project on Corriere dei Piccoli, oral culture, childhood, and the transformation of Italian comics within media ecology."
+line: vivo
+line_label: "FNRS project · ULB · 2025–2028"
 permalink: /projects/vivo/
 author_profile: true
 ---
@@ -94,33 +96,10 @@ This phase was presented at the conferences *Periodicals and Their Practices of 
 
 ## Key publications
 
-- **Playing with the Other: Race, Spectacle, and Visual Pedagogy in *Corriere dei Piccoli*, 1908–1910**  
-  *Image & Narrative*, accepted for publication  
-  Data: [Corriere dei Piccoli 1908–1910 — Racialised Representations Dataset](https://doi.org/10.5281/zenodo.20053781) (Zenodo, CC BY 4.0)
-
-- **Italian Fascism, the Middle-Class Imaginary, and Urbanization: Carlo Bisi’s *Sor Pampurio* in the Pages of *Corriere dei Piccoli***  
-  (with G. Busi Rizzi), *Journal of Graphic Novels and Comics*, accepted for publication
-
-- **La bande chantée: tradition orale et croyances pédagogiques dans le *Corriere dei Piccoli***  
-  (with Eva Van de Wiele), *Comicalités. Études de culture graphique*, 2024  
-  [Read the article](https://journals.openedition.org/comicalites/9855)
+{% include pub-list.html tag="vivo" sort="year" %}
 
 ---
 
 ## Conference presentations
 
-- **Beyond the Balloon: The *Corriere dei Piccoli* Page (1908–1910) as a Performative Space between Folklore and Modernity**  
-  *Drawing Connections – The Stories We Tell*, Malmö University, November 2026  
-  [Download slides (PDF)](/files/vivo/vivo-malmo-2026.pdf)
-
-- **Corriere dei Piccoli as an Editorial Device of Selection: Comics, Serialised Novels, Columns, and Bourgeois Pedagogy (1908–1910)**  
-  (with Eva Van de Wiele), *Periodicals and Their Practices of Selection*, Philipps-Universität Marburg, October 2026  
-  [Download slides (PDF)](/files/vivo/vivo-marburg-2026.pdf)
-
-- **Playing with the Other: Race, Spectacle and Visual Pedagogy in *Corriere dei Piccoli* (1908–1909)**  
-  *Comics and the Politics of Looking*, Ghent, September 2025  
-  [Download slides (PDF)](/files/vivo/vivo-ghent-2025.pdf)
-
-- **Corriere dei Piccoli in the Italian Media Ecosystem: Orality, Childhood, and Cultural Transformation**  
-  *Popular Cultures*, Messina, October 2025  
-  [Download slides (PDF)](/files/vivo/vivo-messina-2025.pdf)
+{% include talk-list.html tag="vivo" %}

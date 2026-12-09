@@ -1,15 +1,12 @@
 main:
-  - title: "Home"
-    url: /
-
-  - title: "Publications"
-    url: /publications/
+  - title: "Research"
+    url: /research/
 
   - title: "Projects"
     url: /projects/
 
-  - title: "Research Networks"
-    url: /research-networks/
+  - title: "Publications"
+    url: /publications/
 
   - title: "Talks"
     url: /talks/
@@ -19,5 +16,3 @@ main:
 
   - title: "CV"
     url: /cv/
-
-

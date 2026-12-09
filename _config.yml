@@ -51,6 +51,7 @@ publication_category:
 
 # Site Settings
 teaser                   :
+og_image                 : "og-default.jpg"
 breadcrumbs              : false
 words_per_minute         : 160
 future                   : true
@@ -70,7 +71,7 @@ staticman:
   requiredFields         : ['name', 'email', 'message']
 
 atom_feed:
-  hide                   : false
+  hide                   : true
   path                   :
 
 # SEO

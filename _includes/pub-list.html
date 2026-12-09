@@ -1,0 +1,14 @@
+{%- comment -%}
+Publication list from _data/publications.yml.
+Parameters (all optional): type, tag, selected (true), limit, sort ("year" sorts all by year, newest first).
+{%- endcomment -%}
+{%- assign pubs = site.data.publications -%}
+{%- if include.type -%}{%- assign pubs = pubs | where: "type", include.type -%}{%- endif -%}
+{%- if include.tag -%}{%- assign pubs = pubs | where_exp: "p", "p.tags contains include.tag" -%}{%- endif -%}
+{%- if include.selected -%}{%- assign pubs = pubs | where: "selected", true -%}{%- endif -%}
+{%- if include.sort == "year" -%}{%- assign pubs = pubs | sort: "year" | reverse -%}{%- endif -%}
+<ul class="pub-list">
+{%- for p in pubs limit: include.limit -%}
+{% include pub-item.html pub=p %}
+{%- endfor -%}
+</ul>

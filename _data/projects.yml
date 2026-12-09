@@ -1,0 +1,33 @@
+# Projects and research lines shown as cards on the home and Projects pages.
+# line: colour key (vivo, panics, digital, sport, messina); image: optional, under /images/
+- line: vivo
+  kicker: FNRS project · ULB · 2025–2028
+  title: ViVo – Visualising Voices
+  url: /projects/vivo/
+  image: vivo-cdp-captions.jpg
+  image_alt: A page of Corriere dei Piccoli with rhymed captions under the panels
+  text: A media-ecological study of Corriere dei Piccoli (1908–1931) and the remediation of oral storytelling in early Italian visual culture.
+- line: panics
+  kicker: Research line
+  title: Media Panics and Moral Regulation
+  url: /projects/media-panics/
+  text: Moral panics, censorship and the symbolic governance of comics and illustrated periodicals in Italy, from the 1950s to generative AI.
+- line: digital
+  kicker: Research line
+  title: Digital Comics and Platforms
+  url: /projects/digital-comics/
+  text: A genealogy of digital comics, from early experiments to webcomics, platforms and transmedia seriality.
+- line: sport
+  kicker: Research line
+  title: Sports, Media and Comics
+  url: /projects/sport/
+  image: silva-disegnata-derby.jpg
+  image_alt: A disegnata by Carmelo Silva showing a Milan–Inter derby action
+  text: Sport and comics as twin products of modernity, from Carmelo Silva’s disegnata to digital fandom.
+- line: messina
+  kicker: Completed project · University of Messina · 2021–2023
+  title: Digital Processes of Refunctionalisation
+  url: /projects/rifunzionalizzazione/
+  image: vr_child_dna.jpg
+  image_alt: A child wearing a VR headset interacting with a mixed-reality DNA model
+  text: How digital media, VR and platforms redirect and repurpose existing cultural practices.

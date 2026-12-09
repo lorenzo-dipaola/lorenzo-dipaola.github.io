@@ -1,0 +1,6 @@
+<li class="talk">
+  <strong>{{ include.talk.title | markdownify | remove: '<p>' | remove: '</p>' | strip }}</strong>{% if include.talk.with %} <span class="talk__with">(with {{ include.talk.with }})</span>{% endif %}
+  {%- for d in include.talk.details %}<span class="talk__detail">{{ d | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endfor %}
+  {%- assign yr = include.talk.year | append: '' -%}{%- assign alld = include.talk.details | join: ' ' -%}
+  {%- unless alld contains yr %}<span class="talk__detail">{{ yr }}</span>{% endunless %}
+</li>
