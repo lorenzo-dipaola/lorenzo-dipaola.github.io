@@ -7,7 +7,7 @@ author_profile: true
 ---
 
 <div class="home-hero" markdown="1">
-<p class="home-hero__lead">I am an F.R.S.–FNRS postdoctoral researcher at the Université libre de Bruxelles. I study comics and illustrated periodicals as <strong>media environments</strong>: how popular forms, cultural industries and educational institutions interact, and how media change produces moral panics, regulation and new forms of reading.</p>
+<p class="home-hero__lead">I am an F.R.S.–FNRS postdoctoral researcher at the Université libre de Bruxelles. I study comics and illustrated periodicals as <strong>media environments</strong>: how popular forms, cultural industries and educational institutions interact, generating conflicts, moral panics and long-term transformations.</p>
 
 <p class="home-hero__links"><a href="/research/">Research profile</a> <a href="/publications/">Publications</a> <a href="/cv/">CV</a> <a href="mailto:lorenzo.di.paola@ulb.be">Contact</a></p>
 </div>

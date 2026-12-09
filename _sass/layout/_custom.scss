@@ -122,3 +122,12 @@ html[data-theme="dark"] .pub-filter__btn.is-active { color: #222; }
 
 /* figure captions written as an italic paragraph under an image */
 .page__content img + em, .page__content p > img + em { display: block; }
+
+/* Mobile "Profiles & contact" toggle: readable outlined button in the accent colour */
+.author__urls-wrapper .btn--inverse {
+  color: var(--accent) !important;
+  border: 1px solid var(--accent) !important;
+  background: transparent;
+  font-weight: 600;
+  &:hover { color: #fff !important; background: var(--accent); }
+}

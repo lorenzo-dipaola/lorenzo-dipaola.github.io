@@ -6,23 +6,35 @@ permalink: /projects/media-panics/
 author_profile: true
 ---
 
-This research line studies the **moral panics**, censorship practices and generational conflicts that have accompanied comics and illustrated periodicals in Italy, from the post-war years to the present debate on generative AI. It is the subject of the monograph *Panics in Comics: Moral Regulation, Media Change, and Cultural Conflict in Italy (1950s–Present)*, currently in peer review with Leuven University Press.
+This research line studies the **moral panics**, censorship practices and generational conflicts that have accompanied the emergence of new media, with comics and the illustrated press in Italy as its main case. I approach these phenomena not as irrational reactions or merely repressive mechanisms, but as moments of crisis in which educational expectations, social fears and attempts at symbolic governance become visible. Media panics are, in this sense, sensitive indicators of the tensions between culture, technology and authority.
 
-## Panics as moments of crisis
+The line is the subject of the monograph *Panics in Comics: Moral Regulation, Media Change, and Cultural Conflict in Italy (1950s–Present)*, in peer review with Leuven University Press.
 
-I do not approach media panics as irrational reactions or as purely repressive mechanisms. I read them as moments of crisis in which educational expectations, social fears and attempts at symbolic governance become visible. Seen this way, panics are sensitive indicators of the tensions that shape the relationship between culture, technology and authority, and of the way a society negotiates the arrival of a new medium.
+## The anti-comics movement in post-war Italy
 
-## The anti-comics movement of the 1950s
+The article in the *Journal of Italian Cinema & Media Studies* (2026) reconstructs the Italian anti-comics movement between 1949 and 1962 as a case of moral panic and cultural regulation. Combining moral panic theory, media ecology and the notion of generational consciousness, it analyses newspapers, parliamentary records and audiovisual materials to show how comics were framed as a threat to the morals of young people and to social order. It identifies the moral entrepreneurs and the media that amplified the panic, and follows the Borgo Panigale murder case, the responses of the Christian Democrats and of the Communist Party, and the publishers’ adoption of the *Codice di Garanzia Morale*. Comics emerge not as passive objects of censorship but as symbolic battlegrounds in the conflicts over generations, education and cultural hierarchy that marked Italy’s modernisation.
 
-The core case is the campaign against comics in post-war Italy. Educators, Catholic organisations, politicians and the press framed comics as a threat to children’s literacy and morality, and the campaign led to forms of regulation and self-regulation of the illustrated press. A key instrument was *L’Indicatore della stampa periodica* (1954–1963), a Catholic guide that classified periodicals for families and educators: a laboratory of the Catholic canon in boom-era Italy.
+<figure>
+  <img src="/images/panics-headlines.jpg" alt="Newspaper headlines: 'Suicida a 12 anni vittima dei fumetti', 'Assassino il biondino che si nutriva di fumetti', 'Energica azione dei vescovi francesi contro la stampa immorale'">
+  <figcaption>Press headlines against comics and the “immoral press”. From the slides of G. Busi Rizzi and L. Di Paola, IULM Milan, December 2025.</figcaption>
+</figure>
 
-## Publishing apparatuses under regulation
+## *L’Indicatore della stampa periodica*: a Catholic canon
 
-Regulation also shaped the form and circulation of comics. The case of Cino Del Duca, compared across *L’Intrepido* in Italy and *L’Intrépide* in France (1948–1952), shows how one narrative repertoire was reconfigured under asymmetric constraints: an institutionalised system of control in France, a discursive and intermittent one in Italy. The editorial apparatus, rather than the single work or author, becomes the unit of analysis.
+With Giorgio Busi Rizzi, I study *L’Indicatore della stampa periodica*, the Catholic list that classified periodicals by readership (children, boys, young women, families, students, workers) and by moral judgement: recommended, readable, “with caution”, excluded. In the lists analysed, comics are the most heavily hit category among excluded titles, followed by photo-novels and cine-novels. Read through Stanley Cohen’s notion of moral entrepreneurs, the *Indicatore* appears as a laboratory of the Catholic canon in boom-era Italy, and memoirs by Luca Boschi and Alfredo Castelli show how the lists, posted at church doors, reached readers’ childhoods. The study is published in *Polifemo* (2026).
 
-## From comic books to generative AI
+<figure>
+  <img src="/images/panics-indicatore-1950.jpg" alt="A page of L'Indicatore della stampa periodica with columns of recommended, readable and excluded periodicals">
+  <figcaption><em>L’Indicatore della stampa periodica</em>, year III, no. 2, March–April 1950 (Padua: Presbyterium). From the slides of G. Busi Rizzi and L. Di Paola, IULM Milan, December 2025.</figcaption>
+</figure>
 
-Media panics are not confined to the past. The most recent work looks at the controversy over artificial intelligence in the Italian comics field, around the artist’s “sweat” and the theft of aura, and reads it against the long history of anxieties that have accompanied comics as a medium.
+## Editorial devices under regulation
+
+The article in *Pandemos* (2026) compares Cino Del Duca’s weeklies *L’Intrepido* in Italy and *L’Intrépide* in France between 1948 and 1952. Taking the editorial device (format, periodicity, colour, layout, legal constraints, distribution) as the unit of analysis, it shows how one narrative repertoire was reconfigured for two environments: an institutionalised system of control in France, after the 1949 law on youth publications, and a discursive, intermittent regulation in Italy. Circulation appears less as the transfer of stable works than as their adaptation to a host device, driven by ecological rationality rather than strategic planning.
+
+## Artificial intelligence and the aura
+
+The chapter “Il sudore dell’artista e il furto d’aura” (Meltemi, 2026) extends the perspective to the present, reading the reactions to artificial intelligence in the Italian comics field as a media panic.
 
 ## Publications
 

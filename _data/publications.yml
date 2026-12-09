@@ -228,6 +228,9 @@
   en: 'Digital strips: narrative forms and cultural transformations in contemporary comics'
   tags:
   - digital
+  links:
+  - label: DOI
+    url: https://doi.org/10.6093/2532-6732/6571
 - type: article
   year: 2018
   status: published
