@@ -8,6 +8,11 @@ author_profile: true
 
 This research line reconstructs a **genealogy of digital comics**. Rather than treating digital comics as a break with print, it situates them historically and in relation to the media that feed them and are fed by them, from the first computer-made comics of the 1980s to webcomics, platforms and transmedia franchises. Most of this work is co-authored with Giorgio Busi Rizzi.
 
+<figure>
+  <img src="/images/digital-readers.jpg" alt="Four panels of young readers, from a paper comic magazine to a computer screen and a tablet">
+  <figcaption>From paper to screen: four generations of comics readers.</figcaption>
+</figure>
+
 ## An archaeology of early digital comics
 
 With Mario Tirino, I traced the origins of digital comics to the 1980s, the decade in which comics first met digital tools. The article in *Studies in Comics* (2023) analyses three works: Michael Saenz’s *Shatter* (First Comics, 1985), *Iron Man: Crash* (Marvel, 1988) and Pepe Moreno’s *Batman: Digital Justice* (DC Comics, 1990). Their creators experimented with still rudimentary computers and software, and at the same time imagined dystopian, cyberpunk futures: a paradoxical co-presence of enthusiasm and anxiety about information technologies.
